@@ -187,6 +187,7 @@ export default function PartnerDashboard() {
       <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <Quick to="/sprzedawca/wystaw" icon="➕" title="Wystaw ofertę" text="Sprzedaż, usługa lub wynajem" />
         <Quick to="/sprzedawca/oferty" icon="🖼️" title="Moje oferty" text="Zdjęcia, ceny i ustawienia" />
+        <Quick to="/sprzedawca/sklep" icon="🏬" title="Mój sklep" text="Własny sklep z Twoim logo i adresem" />
         <Quick to="/sprzedawca/zamowienia" icon="🛍️" title="Moje sprzedaże" text={attention.pending_fulfillment > 0 ? `${attention.pending_fulfillment} do realizacji` : "Sprzedaże i realizacja"} />
         <Quick to="/sprzedawca/rezerwacje" icon="📅" title="Moje rezerwacje" text="Terminy usług i wynajmu" />
         <Quick to="/sprzedawca/puls" icon="📈" title="Puls ogłoszeń" text="Wyświetlenia, trendy, podpowiedź ceny" />
@@ -213,6 +214,7 @@ function Quick({ to, icon, title, text }: { to: string; icon: string; title: str
 const SELLER_NAV = (a: Attention) => [
   { to: "/sprzedawca/partner/pulpit", label: "Panel główny", icon: <Ico name="home" size={18} /> },
   { to: "/sprzedawca/oferty", label: "Moje ogłoszenia", icon: <Ico name="bag" size={18} /> },
+  { to: "/sprzedawca/sklep", label: "Mój sklep", icon: <Ico name="house" size={18} /> },
   { to: "/sprzedawca/zamowienia", label: "Zamówienia", icon: <Ico name="cart" size={18} />, badge: a.pending_fulfillment || undefined },
   { to: "/sprzedawca/rezerwacje", label: "Rezerwacje", icon: <Ico name="calendar" size={18} /> },
   { to: "/wiadomosci", label: "Wiadomości", icon: <Ico name="mail" size={18} />, badge: a.unread_messages || undefined },

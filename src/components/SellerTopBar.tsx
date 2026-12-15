@@ -6,6 +6,7 @@ import { Link, useLocation } from "react-router-dom";
 const SECTIONS: { href: string; label: string }[] = [
   { href: "/sprzedawca", label: "Centrum" },
   { href: "/sprzedawca/oferty", label: "Oferty" },
+  { href: "/sprzedawca/sklep", label: "Mój sklep" },
   { href: "/sprzedawca/zamowienia", label: "Zamówienia" },
   { href: "/sprzedawca/rezerwacje", label: "Rezerwacje" },
   { href: "/sprzedawca/rozliczenia", label: "Rozliczenia" },
